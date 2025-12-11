@@ -1,0 +1,31 @@
+/* Center the complete app */
+.app-container {
+
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header styling */
+.header {
+  text-align: center;
+  background: #0099cc;
+  color: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+/* Content layout */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Large screens: side-by-side layout */
+@media (min-width: 768px) {
+  .content {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}

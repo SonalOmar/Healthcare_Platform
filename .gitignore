@@ -1,0 +1,14 @@
+# --- Frontend (React + Vite) ---
+node_modules/
+dist/
+
+# --- Backend (FastAPI + Python) ---
+__pycache__/
+*.pyc
+venv1/
+uploads/
+*.sqlite
+*.sqlite3
+
+# --- MacOS ---
+.DS_Store
